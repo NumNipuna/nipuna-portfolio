@@ -63,7 +63,7 @@ export const personalInfo = {
   // Replace with your real email, CV file path (e.g., '/Nipuna-Charuka-Bandara-CV.pdf'), and profile image path
   email: 'charukab81@gmail.com',
   // Get a free access key at https://web3forms.com (enter charukab81@gmail.com) and paste it here:
-  web3formsAccessKey: '',
+  web3formsAccessKey: '5059d9f9-58f5-4d4f-ab78-1a986122b28d',
   resumeUrl: '#contact',
   resumeNote: 'Add your PDF CV to /public/cv.pdf and update resumeUrl in src/data/portfolio.ts',
   profileImageUrl: '/images/profile.jpg' as string | null,
