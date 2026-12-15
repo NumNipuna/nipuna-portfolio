@@ -46,7 +46,7 @@ export interface CareerInterest {
 export const siteConfig = {
   title: 'Nipuna Charuka Bandara | Data Analytics, BI & Data Engineering',
   description:
-    'Personal portfolio of Nipuna Charuka Bandara — Financial Mathematics & Industrial Statistics graduate, MIS Assistant, and aspiring Data & Big Data Engineer.',
+    'Personal portfolio of Nipuna Charuka Bandara - Financial Mathematics & Industrial Statistics graduate, MIS Assistant, and aspiring Data & Big Data Engineer.',
   url: 'https://your-domain.vercel.app',
 };
 
@@ -91,9 +91,9 @@ export const personalInfo = {
 
 export const aboutContent = {
   summary: [
-    'With an academic foundation in Financial Mathematics and Industrial Statistics from the University of Ruhuna, I approach business problems with analytical rigor—combining statistical thinking, structured data modelling, and practical software tools.',
+    'With an academic foundation in Financial Mathematics and Industrial Statistics from the University of Ruhuna, I approach business problems with analytical rigor-combining statistical thinking, structured data modelling, and practical software tools.',
     'In my professional work across manufacturing and agro-industrial operations, I build management information systems, interactive BI dashboards, and automated reporting workflows that turn raw operational data into clear, actionable decisions.',
-    'Alongside my current work in analytics and BI, I am actively building my capabilities toward Data Engineering and Big Data Engineering—focusing on scalable data pipelines and cloud data platforms.',
+    'Alongside my current work in analytics and BI, I am actively building my capabilities toward Data Engineering and Big Data Engineering-focusing on scalable data pipelines and cloud data platforms.',
   ],
   quickFacts: [
     { label: 'Location', value: 'Colombo, Sri Lanka' },
@@ -108,22 +108,21 @@ export const experiences: ExperienceItem[] = [
     id: 'imo-mis-assistant',
     role: 'MIS Assistant',
     company: 'Imo Chicken & Agro (Pvt) Ltd',
-    period: 'May 2026 – Present',
+    period: 'May 2026 - Present',
     current: true,
     highlights: [
-      'Developing business intelligence dashboards.',
-      'Sales and operational data analysis.',
-      'KPI monitoring and reporting.',
-      'Building web-based data entry applications.',
-      'Automating reporting processes.',
-      'Developing internal business applications.',
+      'Poultry Production Optimization - Excel-based ILP model for production optimization.',
+      'Extension Department KPI Automation - Automated KPI tracking and reporting.',
+      'Sales & Operational Analytics - Sales analysis, KPI monitoring, and interactive dashboards.',
+      'Cash Balance Automation - Excel VBA-based cash calculations and automated PDF reporting.',
+      'Procurement KPI Automation - PostgreSQL-based KPI tracking and automated reporting using Supabase.',
     ],
   },
   {
     id: 'stretchline-qa-intern',
     role: 'Data Analyst Intern (Quality Assurance Department)',
     company: 'Stretchline (Pvt) Ltd · Biyagama',
-    period: 'February 2025 – August 2025',
+    period: 'February 2025 - August 2025',
     current: false,
     highlights: [
       'Automated CSV data imports with VBA, cutting manual data entry time by over 50%.',
@@ -138,7 +137,7 @@ export const experiences: ExperienceItem[] = [
 export const education = {
   degree: 'BSc (Hons) in Financial Mathematics and Industrial Statistics',
   institution: 'University of Ruhuna, Sri Lanka',
-  status: 'Graduated – Member of the First FMIS Batch',
+  status: 'Graduated - Member of the First FMIS Batch',
   subjects: [
     'Statistics and Probability',
     'Financial Mathematics',

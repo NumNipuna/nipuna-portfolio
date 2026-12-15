@@ -155,7 +155,7 @@ export default function Contact() {
             >
               {status === 'sent' && (
                 <div className="rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-sm text-emerald-200">
-                  Message sent! Thank you for reaching out — I&apos;ll get back to you soon.
+                  Message sent! Thank you for reaching out - I&apos;ll get back to you soon.
                 </div>
               )}
 
